@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mahendra Reddy | Cloud & DevOps Engineer</title>
+
+  <!-- Tailwind v3 CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --glass: rgba(255,255,255,0.06);
+      --glass-2: rgba(255,255,255,0.04);
+      --accent: #60a5fa;
+      --accent-2: #7c3aed;
+      --card-border: rgba(255,255,255,0.06);
+      --glass-text: rgba(255,255,255,0.92);
+    }
+
+    html, body {
+      height:100%;
+      font-family: "Inter", system-ui, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #0f172a 0%, #0b1220 40%, #071029 100%);
+      color: var(--glass-text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .glass {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(12px) saturate(150%);
+      -webkit-backdrop-filter: blur(12px) saturate(150%);
+      border-radius: 18px;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.45);
+    }
+
+    .blob {
+      position:absolute;
+      opacity:0.55;
+      filter: blur(60px);
+      pointer-events:none;
+      will-change: transform;
+    }
+
+    .muted { color: rgba(255,255,255,0.65); }
+    .tag {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-weight:600;
+      font-size:0.8rem;
+    }
+
+    /* Light Mode */
+    .light body {
+      background: linear-gradient(180deg, #f6f8fc, #eef2ff);
+      color: #0b1220;
+    }
+    .light .glass {
+      background: rgba(255,255,255,0.8);
+      border: 1px solid rgba(0,0,0,0.1);
+      color: #071029;
+      backdrop-filter: blur(16px);
+    }
+    .light .muted { color:#4b5563; }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background blobs -->
+  <div aria-hidden="true">
+    <div class="blob" style="width:420px;height:420px;background:radial-gradient(circle,#7c3aed,transparent);left:-100px;top:-120px;"></div>
+    <div class="blob" style="width:360px;height:360px;background:radial-gradient(circle,#60a5fa,transparent);right:-100px;top:40vh;"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="fixed inset-x-0 top-4 z-50 px-6">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-xl glass flex items-center justify-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Devops-toolchain.svg/512px-Devops-toolchain.svg.png"
+               class="w-8 h-8 opacity-90">
+        </div>
+        <div>
+          <div class="font-bold text-lg">Pallamparti Mahendra Reddy</div>
+          <div class="text-sm muted">Cloud & DevOps Engineer</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#projects" class="muted hover:text-white">Projects</a>
+        <a href="#skills" class="muted hover:text-white">Skills</a>
+        <a href="#certifications" class="muted hover:text-white">Certifications</a>
+        <a href="#education" class="muted hover:text-white">Education</a>
+        <a href="#contact" class="muted hover:text-white">Contact</a>
+        <a href="https://drive.google.com/file/d/16WhWnNSi8D4HYYGRDBqGvKIO3xTPcS_y/view?usp=sharing"
+           target="_blank" class="tag ml-3">Resume</a>
+      </nav>
+
+      <button id="themeBtn" class="p-2 glass rounded-lg ml-3 text-white">☀️</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="pt-32 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    <div class="space-y-6">
+      <div class="tag">Cloud · DevOps · Automation</div>
+
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+        Building scalable cloud systems & automated DevOps pipelines.
+      </h1>
+
+      <p class="text-lg muted max-w-xl">
+        I'm Mahendra — a Cloud & DevOps Engineer who loves automation, scalable AWS architectures,
+        and container orchestration. I completed my B.Tech in 2025 (ECE) and specialize in
+        AWS, Terraform, Docker, Kubernetes, Jenkins, and CI/CD pipelines.
+      </p>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="https://drive.google.com/file/d/16WhWnNSi8D4HYYGRDBqGvKIO3xTPcS_y/view?usp=sharing"
+           target="_blank"
+           class="px-5 py-3 rounded-xl glass font-semibold transition hover:scale-105">Download Resume</a>
+
+        <a href="#projects"
+           class="px-5 py-3 rounded-xl bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold transition hover:-translate-y-1">
+          View Projects
+        </a>
+      </div>
+
+      <!-- Quick stats -->
+      <div class="grid grid-cols-3 max-w-md gap-4">
+        <div class="glass p-4 text-center">
+          <div class="text-2xl font-bold">100+</div>
+          <div class="muted text-sm">Days of Learning</div>
+        </div>
+        <div class="glass p-4 text-center">
+          <div class="text-2xl font-bold">3</div>
+          <div class="muted text-sm">Major Projects</div>
+        </div>
+        <div class="glass p-4 text-center">
+          <div class="text-2xl font-bold">AWS · K8s</div>
+          <div class="muted text-sm">Core Stack</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass p-6">
+      <h3 class="font-bold text-xl mb-3">Profile Summary</h3>
+      <p class="muted text-sm">
+        Cloud & DevOps Engineer skilled in AWS, Linux, Jenkins, Docker, Kubernetes, Terraform,
+        and scripting. Focused on secure, scalable architectures and end-to-end automation.
+      </p>
+
+      <div class="mt-6 flex gap-3">
+        <a href="https://www.linkedin.com/in/pallamparti-mahendra-reddy-83bb20268/"
+           target="_blank" class="flex-1 glass p-3 rounded text-center">LinkedIn</a>
+        <a href="https://github.com/mahendra-6604"
+           target="_blank" class="flex-1 glass p-3 rounded text-center">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="max-w-6xl mx-auto px-6 mt-20">
+    <h2 class="text-2xl font-semibold mb-4">Skills</h2>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="glass p-5"><h3 class="font-semibold">Cloud</h3><p class="muted text-sm mt-2">AWS: EC2, S3, IAM, VPC, Route53, EFS, CloudWatch</p></div>
+      <div class="glass p-5"><h3 class="font-semibold">CI/CD</h3><p class="muted text-sm mt-2">Jenkins, GitHub Actions, Maven, SonarQube</p></div>
+      <div class="glass p-5"><h3 class="font-semibold">Containers</h3><p class="muted text-sm mt-2">Docker, Kubernetes</p></div>
+      <div class="glass p-5"><h3 class="font-semibold">IaC</h3><p class="muted text-sm mt-2">Terraform, AMIs, Launch Templates</p></div>
+      <div class="glass p-5"><h3 class="font-semibold">Scripting</h3><p class="muted text-sm mt-2">Python, Bash</p></div>
+      <div class="glass p-5"><h3 class="font-semibold">Version Control</h3><p class="muted text-sm mt-2">Git, GitHub, Bitbucket</p></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="max-w-6xl mx-auto px-6 mt-20">
+    <h2 class="text-2xl font-semibold mb-4">Selected Projects</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass p-6">
+        <h3 class="font-bold">Secure AWS Website (EC2 + EFS)</h3>
+        <p class="muted text-sm mt-2">High-availability infra with EC2, EFS, Route 53, HTTPS, automated AMI deployments.</p>
+      </div>
+
+      <div class="glass p-6">
+        <h3 class="font-bold">CI/CD on AWS (Jenkins + Tomcat)</h3>
+        <p class="muted text-sm mt-2">Automated build & deploy pipeline reducing manual effort by 80%.</p>
+      </div>
+
+      <div class="glass p-6">
+        <h3 class="font-bold">Dockerized App + Kubernetes</h3>
+        <p class="muted text-sm mt-2">Containerized application with SonarQube CI, deployed on K8s with scalability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="max-w-6xl mx-auto px-6 mt-20">
+    <h2 class="text-2xl font-semibold mb-4">Certifications</h2>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="glass p-5">
+        <strong>Linux System Administrator</strong>
+        <p class="muted text-sm mt-1">User admin, SSH, services, permissions, server setup.</p>
+      </div>
+
+      <div class="glass p-5">
+        <strong>Cloud Computing</strong>
+        <p class="muted text-sm mt-1">Fundamentals of cloud computing & virtualization.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="max-w-6xl mx-auto px-6 mt-20">
+    <h2 class="text-2xl font-semibold mb-4">Education</h2>
+
+    <div class="glass p-6">
+      <p><strong>B.Tech (ECE)</strong> — NBKR Institute of Science & Technology  
+        <br><span class="muted text-sm">Completed in 2025 · CGPA: 8.01</span></p>
+
+      <p class="mt-4"><strong>Intermediate (MPC)</strong> — Srivema Jr. College  
+        <br><span class="muted text-sm">93.6% (2019–2021)</span></p>
+
+      <p class="mt-4"><strong>SSC</strong> — Viswabharathi High School  
+        <br><span class="muted text-sm">GPA: 9.8</span></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 mt-20 mb-20">
+    <h2 class="text-2xl font-semibold mb-4">Contact</h2>
+
+    <div class="glass p-6">
+      <p><strong>Email:</strong> <a href="mailto:pmr060604@gmail.com" class="underline">pmr060604@gmail.com</a></p>
+      <p class="mt-2"><strong>Phone:</strong> +91 9701630471</p>
+      <p class="mt-2"><strong>LinkedIn:</strong> 
+        <a href="https://www.linkedin.com/in/pallamparti-mahendra-reddy-83bb20268/" class="underline" target="_blank">
+          linkedin.com/in/pallamparti-mahendra-reddy
+        </a>
+      </p>
+      <p class="mt-2"><strong>GitHub:</strong> 
+        <a href="https://github.com/mahendra-6604" class="underline" target="_blank">
+          github.com/mahendra-6604
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="text-center muted pb-10">© 2025 Mahendra Reddy — Automate. Secure. Scale.</footer>
+
+  <!-- Theme Script -->
+  <script>
+    const btn = document.getElementById("themeBtn");
+    btn.addEventListener("click", () => {
+      document.documentElement.classList.toggle("light");
+      btn.innerText = document.documentElement.classList.contains("light") ? "🌙" : "☀️";
+    });
+  </script>
+
+</body>
+</html>
